@@ -1,8 +1,8 @@
-# RF983 Creative Studio
+# RF983 Mad Theory
 
 **Creativity. Technology. Impact.**
 
-Official website repository for RF983 Creative Studio, a digital creative studio offering graphic design, website development, music production, photography, video editing and content writing.
+Official website repository for RF983 Mad Theory, a digital creative studio offering graphic design, website development, music production, photography, video editing and content writing.
 
 ## Structure
 - Static HTML pages
